@@ -10,6 +10,9 @@ Rapporten för det här arbetet ska vara i en post-mortem form. Fokus ligger på
     - Här beskriver du den teknik du har använt och motiverar detta.
     - Berätta om ditt planeringsarbete.
     - Redovisa din planering och dess delar.
+* Tester och lansering
+    - Här redovisar du hur du har testat ditt projekt och med vad, både frontend och backend
+    - Här skriver du även kort om hur sidan behöver hostas
 * Positiva erfarenheter
     - Här beskriver du vad som har gått bra i ditt projekt och analyserar varför.
 * Negativa erfarenheter
